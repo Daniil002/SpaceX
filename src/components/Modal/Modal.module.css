@@ -1,0 +1,65 @@
+/* Задний полупрозрачный фон */
+.overlay {
+  position: fixed; /* фиксируем на весь экран */
+  top: 0;
+  left: 0;
+  width: 100vw; /* ширина экрана */
+  height: 100vh; /* высота экрана */
+  background-color: rgba(0, 0, 0, 0.5); /* затемнение */
+  display: flex; /* для центрирования */
+  align-items: center;
+  justify-content: center;
+  z-index: 1000; /* поверх всего */
+}
+
+.modal {
+  background-color: white;
+  width: 900px;
+  height: 550px;
+  text-align: start;
+  color: black;
+  padding-left: 10px;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  border-radius: 8px;
+}
+
+
+
+.modal__img {
+  width: 200px;
+  height: 200px;
+  position: relative;
+  left: 38%;
+}
+
+.modal__info {
+  margin-bottom: 16px;
+}
+
+.modal__info p {
+  margin: 0;
+  padding: 2px 0;
+  line-height: 1.2;
+}
+
+.modal__info p:first-child {
+  font-weight: bold;
+  padding-bottom: 4px;
+  
+}
+
+.modal__info p:nth-child(2) {
+    color: grey;
+}
+
+.details__title {
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.details__text {
+  margin-top: 0;
+  padding-bottom: 1px;
+  color: grey;
+}

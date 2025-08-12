@@ -1,0 +1,38 @@
+.card {
+    height: 350px;
+    width: 270px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+    position: relative; /* точка отсчёта для кнопки */
+
+}
+
+.card__img {
+    width: 80px;
+    height: 80px;
+    background-color: tomato;
+    margin-top: 45px;
+}
+
+
+.card__info {
+    color: black;
+    font-size: 14px;
+
+}
+
+.card__info p {
+    color: gray;
+}
+
+.card__button {
+    
+    background-color: #0077ff;
+    width: 230px;
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    
+
+}
